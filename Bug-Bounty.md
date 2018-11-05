@@ -1,7 +1,7 @@
 Welcome to the BTH wiki!
 
 For those interested in contributing to Bithereum’s development, you can submit a pull request or report any issues/bugs to the official Bithereum Network github:
-https://github.com/BTHPOS
+https://github.com/BTHPOS/BTH/issues
 
 If you come across any bugs or issues, please report them as an issue on github and enter in the following information to the issue. If the issue proves to be legitimate, the issuer will be rewarded BTH based on the severity of the issue. The issuer just needs to list whether the severity is low, medium, or high, and if the Bithereum team deems this to be accurate, the issuer will be rewarded accordingly.
 
